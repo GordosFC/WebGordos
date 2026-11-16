@@ -1419,12 +1419,39 @@
     "jornada": 2,
     "fecha": "15-11-2026",
     "hora": "13:00",
-    "rival": "Jager Gang Gijón",
+    "rival": "Jagger Gang Gijón",
     "local": true,
-    "golesFavor": null,
-    "golesContra": null,
+    "propiaRival": 1,
+    "golesFavor": 7,
+    "golesContra": 2,
+    "cronica": "Empezamos perdiendo con un gol del rival tras un rechace al borde del ares. Respondemos bien con los goles de Llanty Crack de falta y de Calle Janolo tras una fantástica asistencia de Toni el Flaco. Para la segunda parte, conseguimos marcar comodamente varios goles, como el de Nivo el Pirata, y el impresionante hat trick de Toni el Flaco.",
     "apariciones": [
-      
+      {
+        "jugador": "janto",
+        "goles": 3,
+        "asistencias": 2,
+        "mvp": true
+      },
+      {
+        "jugador": "llanty",
+        "goles": 1,
+        "asistencias": 1,
+        "mvp": true
+      },
+      {
+        "jugador": "alegre",
+        "asistencias": 1
+      },
+      {
+        "jugador": "calle",
+        "goles": 1,
+        "asistencias": 1
+      },
+      {
+        "jugador": "nivo",
+        "goles": 1
+      },
+      {"jugador": "muelsa"}, {"jugador": "jivo"}, {"jugador": "delmo"}
     ]
   },
   {
