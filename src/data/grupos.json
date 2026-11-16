@@ -87,6 +87,13 @@
       "visitante": "UP Las Vegas",
       "golesLocal": 5,
       "golesVisitante": 0
+    },
+    {
+      "jornada": 2,
+      "local": "Real Hiroshing de Gijón",
+      "visitante": "Team Cremas",
+      "golesLocal": 3,
+      "golesVisitante": 4
     }
   ]
 }
