@@ -1310,9 +1310,14 @@
     "rival": "Moris y Costales",
     "local": true,
     "golesFavor": 0,
-    "golesContra": 5,
-    "incomparecencia": "nosotros",
-    "apariciones": []
+    "golesContra": 3,
+    "apariciones": [
+      {
+        "jugador": "llanty",
+        "mvp": true
+      },
+      {"jugador": "janto"}, {"jugador": "llanty"}, {"jugador": "alegre"}, {"jugador": "mauro"}, {"jugador": "zelda"}, {"jugador": "nachols"}, {"jugador": "jivo"}
+    ]
   },
   {
     "id": "07-06-2026-a",
