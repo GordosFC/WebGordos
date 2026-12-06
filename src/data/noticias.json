@@ -23,7 +23,7 @@
     "tipo": "premio",
     "titulo": "La Hamburguesa de Oro 2024 ya ha sido entregada",
     "resumen": "Chala se convierte en el mejor jugador de la temporada 23/24 de Gordos FC.",
-    "cuerpo": "Tras concluir las votaciones de la gala de premios de Gordos, Chala sale elegido como mejor jugador de la temporda recibiendo la hamburguesa de oro. Además Vox el Facha consigue el premio al mejor portero, Llanty Crack al mejor gol y Fran el de la India al máximo goleador tras sus fantasticos 7 goles.",
+    "cuerpo": "Tras concluir las votaciones de la gala de premios de Gordos, Chala sale elegido como mejor jugador de la temporda 23/24, recibiendo la hamburguesa de oro. Además Vox el Facha consigue el premio al mejor portero, Llanty Crack al mejor gol y Fran el de la India al máximo goleador tras sus fantasticos 7 goles.",
     "fotos": [
       "chala.jpg",
       "llanty.png",
@@ -53,7 +53,7 @@
     "tipo": "general",
     "titulo": "Confirmado. Otra temporada más en el AHA",
     "resumen": "Gordos volverá una temporada más a la liga del Abierto Hasta el Amanecer en mareo.",
-    "cuerpo": "Después de la temporada pasada con pocos goles y con pocas victorias, volvemos con más ganas que nunca y confiados en que este año conseguiremos cosas grandes. Además, algunos de nuestros jugadores que no estuvieron disponibles este úlitmo año por Erasmus vuelven mejor entrenados que nunca. Los jugadores son: Push la Bomba, Delmo el Tiktoker y Davo el Bicicletero.",
+    "cuerpo": "Después de la temporada pasada con pocos goles y con pocas victorias, volvemos con más ganas que nunca y confiados en que este año conseguiremos cosas grandes. Además, algunos de nuestros jugadores que no estuvieron disponibles este úlitmo año por Erasmus vuelven mejor entrenados que nunca. Los jugadores son: Puch la Bomba, Delmo el Tiktoker y Davo el Bicicletero.",
     "portada": "foto.jpg"
   },
   {
@@ -82,7 +82,6 @@
     "titulo": "Confirmado el calendario del 1er split de la temporada 2026/27",
     "resumen": "Ya está disponible el calendario del primer split de esta nueva temporada.",
     "cuerpo": "Los partidos se podrán ver en el apartado de [temporada](/temporadas/2026-27/). El partido que esté más cerca se podrá ver en el inicio de la web, tanto el rival, como la fecha. Abajo se puede ver una foto con todos los grupos, el nuestro el el D de 3ª división.",
-    "destacada": true,
     "fotos": [
       "grupos.png"
     ],
@@ -134,7 +133,6 @@
     "titulo": "Vuelve Gordos FC con una victoria en su debut",
     "resumen": "Gordos FC consigue su primera victoria del split ganando a Real Hiroshing de Gijón.",
     "cuerpo": "Tras un largo verano y una temporada pasada con muchos tropiezos y malas pasadas, Gordos vuelve por todo lo alto. El equipo ha demostrado una muy buena actitud, consiguiendo una victoria contra el Real Hiroshing de Gijón por 4 goles a 2.\n\nGran partido de nuestro capitán [Calle Janolo](/jugadores/calle/), que ha salido MVP del partido después de su doblete, tras dos asistencias de un estelar [Llanty Crack](/jugadores/llanty/). Los otros goles tienen la firma del debutante [Alegre el Triste](/jugadores/alegre/) con asistencia de uno de nuestro capitanes, [Toni el Flaco](/jugadores/janto/), que además marcó su propio gol de un corner centrado por [Nivo el Pirata](/jugadores/nivo/).\n\nMención especial y agradeciemiento a [Tomas el Petardo](/jugadores/tomas/), que ha vuelto después de mucho tiempo a jugar con nosotros, esta vez defendiendo la porteria de la mejor manera posible.\n\nAhora toca centrarse en el próximo partido, un partido especialmente importante para algunos de nuestros jugadores y muy clave para el club.\n\n¡Vamos Gordos 💛!",
-    "destacada": true,
     "fotos": [
       "foto_partido (1).jpeg",
       "foto_partido (2).jpeg",
@@ -151,5 +149,35 @@
       "foto_partido (14).jpeg"
     ],
     "portada": "equipo.jpg"
+  },
+  {
+    "id": "victoria-6-12-26",
+    "fecha": "06-12-2026",
+    "tipo": "partido",
+    "titulo": "¡Tercera victoria consecutiva!",
+    "resumen": "Líderes a falta de un partido de fase de grupos.",
+    "cuerpo": "Gordos FC consigue dar un gran paso batiendo a los primeros del grupo y coronándose ahora como tal tras un fantástico resultado de 6 a 2 frente a Team Cremas.\n\nGran partido de [Pipa el Pro](/jugadores/pipa/) que ha conseguido salir MVP del partido después de salvarnos con sus grandes paradas. También mencionar el doblete de nuestro ya legendario jugador [Jivo el Ladrón](/jugadores/jivo/), que hoy ha tenido un partido estupendo, tanto ofensiva como defensivamente. Por último agradecer a [Da silva](/jugadores/dasilva/) y a [Mauro](/jugadores/mauro/) que hoy han venido como refuerzos y han aportado una gran ayuda a nuestro equipo.\n\nCon este triunfo ya mandamos en la tabla, así que el último partido de la fase regular se presenta más tranquilo. Aun así, no hay que relajarse: toca empezar a prepararse bien para el play-off, donde se decide todo.",
+    "destacada": true,
+    "fotos": [
+      "foto-partido (1).jpg",
+      "foto-partido (2).jpg",
+      "foto-partido (3).jpg",
+      "foto-partido (4).jpg",
+      "foto-partido (5).jpg",
+      "foto-partido (6).jpg",
+      "foto-partido (7).jpg",
+      "foto-partido (8).jpg",
+      "foto-partido (9).jpg",
+      "foto-partido (10).jpg",
+      "foto-partido (11).jpg",
+      "foto-partido (12).jpg",
+      "foto-partido (13).jpg",
+      "foto-partido (14).jpg",
+      "foto-partido (15).jpg",
+      "foto-partido (16).jpg",
+      "foto-partido (17).jpg",
+      "foto-partido (18).jpg"
+    ],
+    "portada": "foto-equipo.jpg"
   }
 ]

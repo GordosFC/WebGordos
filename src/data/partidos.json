@@ -1464,10 +1464,38 @@
     "hora": "13:45",
     "rival": "Team Cremas",
     "local": true,
-    "golesFavor": null,
-    "golesContra": null,
+    "golesFavor": 6,
+    "golesContra": 2,
+    "cronica": "Buen comienzo con un gol temprano de Calle Janolo a pase de Jivo el Ladrón. 2 goles del rival nos ponen por debajo a falta de 5 minutos de la primera parte, pero un gol en el último segundo de Toni el Flaco a pase de Calle Janolo pone el 2 a 2 al descanso. Segunda parte más cómoda, donde ellos se lanzaron más al ataque y nosotros supimos aprovecharlo con una buena defensa y los goles de Jivo el Ladrón, Da silva y Mauro.",
     "apariciones": [
-      
+      {
+        "jugador": "jivo",
+        "goles": 2,
+        "asistencias": 1
+      },
+      {
+        "jugador": "calle",
+        "goles": 1,
+        "asistencias": 2
+      },
+      {
+        "jugador": "janto",
+        "goles": 1
+      },
+      {
+        "jugador": "mauro",
+        "goles": 1,
+        "asistencias": 1
+      },
+      {
+        "jugador": "dasilva",
+        "goles": 1
+      },
+      {
+        "jugador": "pipa",
+        "mvp": true
+      },
+      {"jugador": "muelsa"}, {"jugador": "llanty"}, {"jugador": "alegre"}
     ]
   },
   {
