@@ -32,9 +32,9 @@
   { "id": "pilo",   "nombre": "Pilo (UD Cena)",   "apodo": "Pilo",  "dorsal": 40, "posicion": "Defensa" },
   { "id": "nachols",   "nombre": "Nachols",   "apodo": "Nachete",  "dorsal": 67, "posicion": "Banda" },
   { "id": "torpas",   "nombre": "Torpas el Clasico",   "apodo": "Pastor",  "dorsal": 11, "posicion": "Delantero" },
-  { "id": "alberto",   "nombre": "Alberto (compañero de uni de Samuel)",   "apodo": "Alberto",  "dorsal": 4, "posicion": "Defensa" },
-  { "id": "fita",   "nombre": "Fita (compañero de uni de Samuel)",   "apodo": "Rafita",  "dorsal": 10, "posicion": "Delantero" },
   { "id": "zelda",   "nombre": "Zelda (Diego)",   "apodo": "ZeldaGamer",  "dorsal": 75, "posicion": "Defensa" },
   { "id": "mauro",   "nombre": "Mauro (hermano de Llanty)",   "apodo": "Mauro",  "dorsal": 8, "posicion": "Mediocentro" },
+  { "id": "alberto",   "nombre": "Alberto (compañero de uni de Samuel)",   "apodo": "Alberto",  "dorsal": 4, "posicion": "Defensa" },
+  { "id": "fita",   "nombre": "Fita (compañero de uni de Samuel)",   "apodo": "Rafita",  "dorsal": 10, "posicion": "Delantero" },
   { "id": "dasilva",   "nombre": "Da silva (compañero de uni de Samuel)",   "apodo": "Da silva",  "dorsal": 10, "posicion": "Delantero" }
 ]
