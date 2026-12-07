@@ -179,5 +179,19 @@
       "foto-partido (18).jpg"
     ],
     "portada": "foto-equipo.jpg"
+  },
+  {
+    "id": "clasificados-1split",
+    "fecha": "07-12-2026",
+    "tipo": "general",
+    "titulo": "¡Clasificados al Play Off del primer split!",
+    "resumen": "Tercera victoria seguida y billete al Play Off como líderes de grupo",
+    "cuerpo": "¡Ya es oficial! Después de nuestra tercera victoria consecutiva en este split, ya estamos matemáticamente clasificados al play off, y además como primeros de grupo.\n\nLa racha llega en el mejor momento y confirma el trabajo de todo el equipo en este tramo decisivo. Ahora toca mirar hacia adelante con ambición y máxima ilusión.\n\nConfiamos plenamente en el equipo para el tan ansiado ascenso a segunda que nunca hemos conseguido por mérito propio. ¡A la tercera va la vencida!",
+    "destacada": true,
+    "fotos": [
+      "foto-equipo.jpg",
+      "foto-equipo2.jpg"
+    ],
+    "portada": "foto-clasificados.jpg"
   }
 ]
