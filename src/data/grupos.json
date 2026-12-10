@@ -108,6 +108,13 @@
       "visitante": "Real Hiroshing de Gijón",
       "golesLocal": 3,
       "golesVisitante": 4
+    },
+    {
+      "jornada": 4,
+      "local": "Jagger Gang Gijón",
+      "visitante": "UP Las Vegas",
+      "golesLocal": 4,
+      "golesVisitante": 5
     }
   ]
 }
