@@ -1513,10 +1513,27 @@
     "hora": "10:45",
     "rival": "UP Las Vegas",
     "local": true,
-    "golesFavor": null,
-    "golesContra": null,
+    "golesFavor": 2,
+    "golesContra": 3,
     "apariciones": [
-      
+      {
+        "jugador": "nivo",
+        "goles": 1
+      },
+      {
+        "jugador": "muelsa",
+        "goles": 1
+      },
+      {
+        "jugador": "puch",
+        "asistencias": 2,
+        "mvp": true
+      },
+      {
+        "jugador": "avelino",
+        "mvp": true
+      },
+      {"jugador": "calle"}, {"jugador": "chala"}, {"jugador": "jivo"}, {"jugador": "pipa"}, {"jugador": "alegre"}
     ]
   },
   {
@@ -1525,8 +1542,8 @@
     "split": 1,
     "fase": "playoff",
     "fecha": "20-12-2026",
-    "hora": "11:45",
-    "rival": "por definir",
+    "hora": "12:30",
+    "rival": "Last Breath",
     "local": true,
     "golesFavor": null,
     "golesContra": null,

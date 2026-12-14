@@ -193,5 +193,15 @@
       "foto-equipo2.jpg"
     ],
     "portada": "foto-clasificados.jpg"
+  },
+  {
+    "id": "gol-200",
+    "fecha": "14-12-2026",
+    "tipo": "general",
+    "titulo": "¡Gol 200 en la historia del club!",
+    "resumen": "Gordos FC llega a 200 goles a favor en su historia.",
+    "cuerpo": "Hemos alcanzado el gol 200 en la historia del club. El tanto histórico llevó la firma de [Nivo el Pirata](/jugadores/nivo/), tras una gran asistencia de [Puch la Bomba](/jugadores/puch/), en una jugada que ya forma parte del archivo de Gordos FC.",
+    "destacada": true,
+    "portada": "portada.jpg"
   }
 ]

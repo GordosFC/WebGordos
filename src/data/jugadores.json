@@ -36,5 +36,6 @@
   { "id": "mauro",   "nombre": "Mauro (hermano de Llanty)",   "apodo": "Mauro",  "dorsal": 8, "posicion": "Mediocentro" },
   { "id": "alberto",   "nombre": "Alberto (compañero de uni de Samuel)",   "apodo": "Alberto",  "dorsal": 4, "posicion": "Defensa" },
   { "id": "fita",   "nombre": "Fita (compañero de uni de Samuel)",   "apodo": "Rafita",  "dorsal": 10, "posicion": "Delantero" },
-  { "id": "dasilva",   "nombre": "Da silva (compañero de uni de Samuel)",   "apodo": "Da silva",  "dorsal": 10, "posicion": "Delantero" }
+  { "id": "dasilva",   "nombre": "Da silva (compañero de uni de Samuel)",   "apodo": "Da silva",  "dorsal": 10, "posicion": "Delantero" },
+  { "id": "avelino",   "nombre": "Avelino",   "apodo": "Velutino",  "dorsal": 10, "posicion": "Delantero" }
 ]

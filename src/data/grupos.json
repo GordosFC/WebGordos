@@ -79,7 +79,7 @@
 {
   "temporada": "2026-27",
   "split": 1,
-  "grupoFinalizado": false,
+  "grupoFinalizado": true,
   "resultados": [
     {
       "jornada": 1,
@@ -115,6 +115,13 @@
       "visitante": "UP Las Vegas",
       "golesLocal": 4,
       "golesVisitante": 5
+    },
+    {
+      "jornada": 5,
+      "local": "Real Hiroshing de Gijón",
+      "visitante": "Jagger Gang Gijón",
+      "golesLocal": 10,
+      "golesVisitante": 3
     }
   ]
 }

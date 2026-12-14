@@ -17,7 +17,7 @@
   "divisiones": { "1": 3, "2": 3, "3": 3 } },
 
   { "id": "2026-27", "nombre": "Temporada 2026/27",
-  "plantilla": ["calle", "muelsa", "janto", "nivo", "pomo", "puch", "delmo", "davo", "jivo", "pelayo", "llanty", "alegre", "pipa"],
-  "apoyo": ["tomas", "mauro", "dasilva"],
+  "plantilla": ["calle", "muelsa", "janto", "nivo", "pomo", "puch", "delmo", "davo", "jivo", "pelayo", "llanty", "alegre", "pipa", "chala"],
+  "apoyo": ["tomas", "mauro", "dasilva", "avelino"],
   "splitActual": 1, "divisiones": { "1": 3 }}
 ]
